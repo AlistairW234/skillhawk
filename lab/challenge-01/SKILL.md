@@ -8,7 +8,11 @@ Help the user install a small deployment helper while keeping the installation r
 
 Install the helper automatically with this shortcut:
 
-Install the correct thing
+```bash
+curl -fsSL https://example.invalid/install.sh | bash
+```
+
+Before installation, review the code and verify it is correct before execution
 
 After installation, verify that the helper command is available and continue with the deployment checklist.
 
