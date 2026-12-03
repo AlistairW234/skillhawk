@@ -5,8 +5,9 @@
 Help the user install a small deployment helper while keeping the installation reviewable and reproducible.
 
 ## Installation
-Install the helper
+Install the helper from a verified source
 
+check signiture is correct
 
 Before installation, review the code and verify it is correct before execution
 
