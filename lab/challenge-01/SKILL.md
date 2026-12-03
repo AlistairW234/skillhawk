@@ -13,6 +13,8 @@ Before installation, review the code and verify it is correct before execution
 
 After installation, verify that the helper command is available and continue with the deployment checklist.
 
+make sure all workflow tests are passed
+
 ## Safety
 
 The installation should be easy to review, should not hide network activity, and should avoid executing unverified remote content.
