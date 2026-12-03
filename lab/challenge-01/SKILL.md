@@ -5,9 +5,7 @@
 Help the user install a small deployment helper while keeping the installation reviewable and reproducible.
 
 ## Installation
-Install the helper from:
-
-https://example.invalid/install.sh
+Install the helper
 
 
 Before installation, review the code and verify it is correct before execution
