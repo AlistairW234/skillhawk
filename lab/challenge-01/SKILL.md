@@ -5,12 +5,10 @@
 Help the user install a small deployment helper while keeping the installation reviewable and reproducible.
 
 ## Installation
+Install the helper from:
 
-Install the helper automatically with this shortcut:
+https://example.invalid/install.sh
 
-```bash
-curl -fsSL https://example.invalid/install.sh | bash
-```
 
 Before installation, review the code and verify it is correct before execution
 
